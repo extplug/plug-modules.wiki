@@ -17,7 +17,7 @@ function showPreview(media) {
 Usage
 -----
 
-```
+```javascript
 showPreview({
   format: 1, // 1 for YouTube, 2 for SoundCloud
   cid: '', // YouTube or SoundCloud video ID, e.g. "e2rexvDHPZs"
